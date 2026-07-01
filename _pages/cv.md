@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "CV"
+title: "Resume"
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -9,56 +9,31 @@ redirect_from:
 
 {% include base_path %}
 
-Education
+Summary
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+[One or two sentences summarizing your experience as a data analyst — years of experience, industries, and the kind of impact you deliver.]
+
+Skills
+======
+* **Languages & Querying:** SQL, Python (pandas, numpy)
+* **Visualization / BI:** Tableau, Power BI, Excel
+* **Analysis:** Statistical analysis, A/B testing, forecasting
+* **Other:** Git, data cleaning & pipelines
 
 Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* [Month Year] – Present: Data Analyst
+  * [Company Name]
+  * Duties included: [e.g. built dashboards for X, automated Y report, analyzed Z to inform decisions]
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+* [Month Year] – [Month Year]: [Previous Role]
+  * [Company Name]
+  * Duties included: [key responsibilities and impact]
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
+Education
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* [Degree], [Field of Study], [University Name], [Year]
 
-Publications
+Certifications
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+* [Certification Name], [Issuing Organization], [Year]
