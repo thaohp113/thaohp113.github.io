@@ -3,3 +3,4 @@
 
 # Ignore files created by MacOS
 .DS_Store
+.claude

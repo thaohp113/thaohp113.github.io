@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <title>Projects · Ha Phuong Thao</title>
-    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    <link rel="icon" type="image/gif" href="assets/images/favicon.gif">
     <!-- Stylesheets -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/css/bootstrap.min.css" integrity="sha512-P5MgMn1jBN01asBgU0z60Qk4QxiXo86+wlFahKrsQf37c9cro517WzVSPPV1tDKzhku2iJ2FVgL67wG03SGnNA==" crossorigin="anonymous" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous">
@@ -16,7 +16,7 @@
 <body data-spy="scroll" data-target="#category-nav" data-offset="100">
     <nav class="navbar navbar-expand-sm navbar-light fixed-top mb-5 shadow-sm">
         <div class="container-lg">
-            <a class="navbar-brand" href="index.html"><span class="prompt-caret">&gt;</span>welcome<span class="brand-cursor"></span></a>
+            <a class="navbar-brand" href="index.html"><img src="assets/images/favicon.gif" alt="" style="height: 1.2em; vertical-align: middle; margin-right: 4px; border-radius: 50%;"><span class="prompt-caret">&gt;</span>welcome<span class="brand-cursor"></span></a>
             <button class="navbar-toggler" style="font-size: 1em; padding: 0.5em;" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
                 <i class="fas fa-map"></i> Menu
             </button>
@@ -28,6 +28,9 @@
                     </li>
                     <li class="nav-item active">
                         <a class="nav-link" href="projects.html">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="misc.html">Misc</a>
                     </li>
                 </ul>
             </div>
@@ -65,6 +68,7 @@
                                 <div id="category-nav" class="nav nav-pills flex-column publications-year-nav">
                                     <a class="nav-link" href="#ai-ml">AI &amp; ML</a>
                                     <a class="nav-link" href="#data-analytics">Data Analytics &amp; Forecasting</a>
+                                    <a class="nav-link" href="#data-viz">Data Visualization</a>
                                 </div>
                             </div>
                         </div>
@@ -93,25 +97,6 @@
                         <div class="card border-0 shadow-sm bg-white">
                             <h6 style="font-family: var(--font-family-monospace, monospace); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--color-accent); background-color: var(--color-surface-tint); padding: 0.6rem 1rem; margin: 0;">// ai &amp; ml</h6>
 
-                            <div class="row no-gutters border-gray rounded-top rounded-bottom" id="chatbot">
-                                <div class="col-md-4 col-xl-3 mb-md-0 p-md-3 d-flex align-items-start publication-container">
-                                    <img src="assets/images/projects/chatbot.png" alt="AI-Powered Learning Chatbot" class="publication-cover rounded-sm">
-                                    <div class="pub-badge">2024</div>
-                                </div>
-                                <div class="col-md-8 col-xl-9 p-3 pl-md-0">
-                                    <h5 class="pub-item-title mt-0 mb-0 font-weight-normal">
-                                        AI-Powered Learning Chatbot for Video Courses
-                                    </h5>
-                                    <p class="mt-0 mb-0 small text-muted">LangChain &middot; RAG &middot; Groq &middot; Streamlit &middot; ChromaDB &middot; Docker &middot; Hugging Face &middot; FastAPI</p>
-                                    <p class="mt-0 mb-0 small text-muted">RAG-based chatbot answering questions grounded in MOOC lecture content using Llama 3 models. Pipeline covers video crawling, transcription, chunking, vector retrieval (ChromaDB), and automated evaluation with RAGAS. Shipped as a Streamlit + FastAPI app, containerized with Docker.</p>
-                                    <p class="small pb-0 mb-0 mt-1 lh-125 abstract-links">
-                                        <a target="_blank" href="https://github.com/your-github" class="item_link">[Code]</a>
-                                    </p>
-                                </div>
-                            </div>
-
-                            <hr class="my-0" style="border-color: var(--color-card-border);">
-
                             <div class="row no-gutters border-gray rounded-top rounded-bottom" id="bahnar-nmt">
                                 <div class="col-md-4 col-xl-3 mb-md-0 p-md-3 d-flex align-items-start publication-container">
                                     <img src="assets/images/projects/bahnar-nmt.png" alt="Bahnar-English Neural Machine Translation" class="publication-cover rounded-sm">
@@ -122,14 +107,55 @@
                                         Bahnar-English Neural Machine Translation
                                     </h5>
                                     <p class="mt-0 mb-0 small text-muted">Hugging Face &middot; OpenNMT &middot; Seq2Seq</p>
-                                    <p class="mt-0 mb-0 small text-muted">Machine translation system for Bahnar, a low-resource Vietnamese ethnic minority language, using a self-collected corpus. Fine-tuned a 235M-parameter Seq2Seq model, evaluated on a held-out 3,000-sample test set.</p>
+                                    <p class="mt-0 mb-0 small text-muted">Bidirectional neural machine translation between Bahnar &mdash; a low-resource Vietnamese ethnic minority language &mdash; and both English and Vietnamese, built on a self-collected corpus with a full pipeline from data cleaning to training and evaluation. Fine-tuned a 235M-parameter Seq2Seq model, evaluated on a held-out 3,000-sample test set.</p>
                                     <div class="project-stats">
                                         <div><span class="stat-num">57.2K</span><span class="stat-label">Sentence pairs</span></div>
                                         <div><span class="stat-num">235M</span><span class="stat-label">Parameters</span></div>
                                         <div><span class="stat-num">40.2&rarr;43.2</span><span class="stat-label">BLEU score</span></div>
                                     </div>
                                     <p class="small pb-0 mb-0 mt-1 lh-125 abstract-links">
-                                        <a target="_blank" href="https://github.com/your-github" class="item_link">[Code]</a>
+                                        <a target="_blank" href="https://github.com/thaohp113/Bahnar-MachineTranslation" class="item_link">[Code]</a>
+                                        <a target="_blank" href="https://www.canva.com/design/DAF7MGRteco/ZOf_fg9Y0EvCMCc9j2iWsw/view?utm_content=DAF7MGRteco&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h114a1e0cdb" class="item_link">[Report]</a>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <hr class="my-0" style="border-color: var(--color-card-border);">
+
+                            <div class="row no-gutters border-gray rounded-top rounded-bottom" id="vinuni-rag-chatbot">
+                                <div class="col-md-4 col-xl-3 mb-md-0 p-md-3 d-flex align-items-start publication-container">
+                                    <img src="assets/images/projects/vinuni-rag-chatbot.png" alt="VinUni Admissions Q&amp;A Chatbot" class="publication-cover rounded-sm">
+                                    <div class="pub-badge">2024</div>
+                                </div>
+                                <div class="col-md-8 col-xl-9 p-3 pl-md-0">
+                                    <h5 class="pub-item-title mt-0 mb-0 font-weight-normal">
+                                        VinUni Admissions Q&amp;A Chatbot (RAG-based)
+                                    </h5>
+                                    <p class="mt-0 mb-0 small text-muted">RAG &middot; Weaviate &middot; pyTelegramBotAPI &middot; Docker</p>
+                                    <p class="mt-0 mb-0 small text-muted">Retrieval-augmented chatbot built on the PrivateGPT architecture with Weaviate vector search, delivered via Telegram to help VinUniversity's Registrar and Admission Offices handle the high volume of applicant and parent questions during admission season.</p>
+                                    <p class="small pb-0 mb-0 mt-1 lh-125 abstract-links">
+                                        <a target="_blank" href="https://github.com/thaohp113/rag_vinuni_chatbot" class="item_link">[Code]</a>
+                                        <a target="_blank" href="https://www.canva.com/design/DAGHzLsFolo/fEpfItEMt6Mr4qfLfgj6jQ/view?utm_content=DAGHzLsFolo&utm_campaign=designshare&utm_medium=link&utm_source=editor#1" class="item_link">[Report]</a>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <hr class="my-0" style="border-color: var(--color-card-border);">
+
+                            <div class="row no-gutters border-gray rounded-top rounded-bottom" id="chatbot">
+                                <div class="col-md-4 col-xl-3 mb-md-0 p-md-3 d-flex align-items-start publication-container">
+                                    <img src="assets/images/projects/chatbot.png" alt="AI-Powered Learning Chatbot" class="publication-cover rounded-sm">
+                                    <div class="pub-badge">2024</div>
+                                </div>
+                                <div class="col-md-8 col-xl-9 p-3 pl-md-0">
+                                    <h5 class="pub-item-title mt-0 mb-0 font-weight-normal">
+                                        AI-Powered Learning Chatbot for Video Courses
+                                    </h5>
+                                    <p class="mt-0 mb-0 small text-muted">yt-dlp &middot; Deepgram &middot; sentence-transformers &middot; ChromaDB &middot; Groq &middot; Ragas &middot; Streamlit &middot; FastAPI &middot; Docker</p>
+                                    <p class="mt-0 mb-0 small text-muted">RAG-based chatbot that answers questions grounded in YouTube lecture content. Downloads and transcribes course playlists (yt-dlp, Deepgram), retrieves relevant segments via ChromaDB, and returns source-attributed answers with video timestamps, evaluated automatically with Ragas. Shipped as a Streamlit + FastAPI app, containerized with Docker.</p>
+                                    <p class="small pb-0 mb-0 mt-1 lh-125 abstract-links">
+                                        <a target="_blank" href="https://github.com/CroissantTeam/LlamaSensei" class="item_link">[Code]</a>
+                                        <a target="_blank" href="https://canva.link/oe7ueu5x96cyk7e" class="item_link">[Report]</a>
                                     </p>
                                 </div>
                             </div>
@@ -143,6 +169,26 @@
                         <div class="card border-0 shadow-sm bg-white">
                             <h6 style="font-family: var(--font-family-monospace, monospace); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--color-accent); background-color: var(--color-surface-tint); padding: 0.6rem 1rem; margin: 0;">// data analytics &amp; forecasting</h6>
 
+                            <div class="row no-gutters border-gray rounded-top rounded-bottom" id="airbnb-data-exploration">
+                                <div class="col-md-4 col-xl-3 mb-md-0 p-md-3 d-flex align-items-start publication-container">
+                                    <img src="assets/images/projects/airbnb.png" alt="Airbnb Data Modeling &amp; Exploration" class="publication-cover rounded-sm">
+                                    <div class="pub-badge">2022</div>
+                                </div>
+                                <div class="col-md-8 col-xl-9 p-3 pl-md-0">
+                                    <h5 class="pub-item-title mt-0 mb-0 font-weight-normal">
+                                        Airbnb Data Modeling &amp; Exploration
+                                    </h5>
+                                    <p class="mt-0 mb-0 small text-muted">MySQL &middot; SQL</p>
+                                    <p class="mt-0 mb-0 small text-muted">Modular MySQL project exploring Airbnb data across hosts, listings, and reviews, as well as geographic dimensions (city, state, country, neighbourhood), to surface pricing and occupancy patterns.</p>
+                                    <p class="small pb-0 mb-0 mt-1 lh-125 abstract-links">
+                                        <a target="_blank" href="https://github.com/thaohp113/sql-practices/tree/main/airbnb%20data%20exploration/Airbnb%20mysql" class="item_link">[Code]</a>
+                                        <a target="_blank" href="https://github.com/thaohp113/sql-practices/blob/main/airbnb%20data%20exploration/CISM2010_Data%20Kween_Project%20Report.pdf" class="item_link">[Report]</a>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <hr class="my-0" style="border-color: var(--color-card-border);">
+
                             <div class="row no-gutters border-gray rounded-top rounded-bottom" id="atm-cash-demand">
                                 <div class="col-md-4 col-xl-3 mb-md-0 p-md-3 d-flex align-items-start publication-container">
                                     <img src="assets/images/projects/atm-cash-demand.png" alt="ATM Cash Demand Prediction" class="publication-cover rounded-sm">
@@ -153,12 +199,61 @@
                                         ATM Cash Demand Prediction
                                     </h5>
                                     <p class="mt-0 mb-0 small text-muted">TensorFlow &middot; scikit-learn &middot; pandas &middot; NumPy</p>
-                                    <p class="mt-0 mb-0 small text-muted">Neural network model to forecast ATM cash demand from historical withdrawal and calendar data. Applied feature selection, feature engineering, and model comparison against a linear regression baseline.</p>
+                                    <p class="mt-0 mb-0 small text-muted">Neural network model to forecast ATM cash demand from historical withdrawal and calendar data. Compared against OLS and Lasso regression baselines (with and without interaction terms); the neural network yielded the lowest train and test error.</p>
                                     <div class="project-stats">
                                         <div><span class="stat-num">6.72&rarr;0.26</span><span class="stat-label">Test MSE</span></div>
                                     </div>
                                     <p class="small pb-0 mb-0 mt-1 lh-125 abstract-links">
-                                        <a target="_blank" href="https://github.com/your-github" class="item_link">[Code]</a>
+                                        <a target="_blank" href="https://github.com/thaohp113/personal-ml-practices/tree/main/ATM%20cash%20demand%20prediction" class="item_link">[Code]</a>
+                                        <a target="_blank" href="https://github.com/thaohp113/personal-ml-practices/blob/main/ATM%20cash%20demand%20prediction/Group%205%20document.pdf" class="item_link">[Report]</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== Data Visualization ===== -->
+                <div class="row mt-3 mb-4" id="data-viz">
+                    <div class="col">
+                        <div class="card border-0 shadow-sm bg-white">
+                            <h6 style="font-family: var(--font-family-monospace, monospace); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--color-accent); background-color: var(--color-surface-tint); padding: 0.6rem 1rem; margin: 0;">// data visualization</h6>
+
+                            <div class="row no-gutters border-gray rounded-top rounded-bottom" id="tornado-visualization">
+                                <div class="col-md-4 col-xl-3 mb-md-0 p-md-3 d-flex align-items-start publication-container">
+                                    <img src="assets/images/projects/tornado-visualization.png" alt="Tornado Data Visualization" class="publication-cover rounded-sm">
+                                    <div class="pub-badge">2024</div>
+                                </div>
+                                <div class="col-md-8 col-xl-9 p-3 pl-md-0">
+                                    <h5 class="pub-item-title mt-0 mb-0 font-weight-normal">
+                                        Tornado Data Visualization
+                                    </h5>
+                                    <p class="mt-0 mb-0 small text-muted">R &middot; ggplot2 &middot; Data Visualization</p>
+                                    <p class="mt-0 mb-0 small text-muted">Group project for a Data Visualization course analyzing historical U.S. tornado records, visualizing spatial and temporal patterns to surface trends in frequency and severity.</p>
+                                    <p class="small pb-0 mb-0 mt-1 lh-125 abstract-links">
+                                        <a target="_blank" href="https://github.com/thaohp113/COMP4010" class="item_link">[Code]</a>
+                                        <a target="_blank" href="https://github.com/thaohp113/COMP4010/blob/master/%5BGroup-G%5DProject1-Report.pdf" class="item_link">[Report]</a>
+                                        <a target="_blank" href="https://github.com/thaohp113/COMP4010/blob/master/%5BGroup-G%5D%20Presentation.pdf" class="item_link">[Presentation]</a>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <hr class="my-0" style="border-color: var(--color-card-border);">
+
+                            <div class="row no-gutters border-gray rounded-top rounded-bottom" id="r-shiny-ml-app">
+                                <div class="col-md-4 col-xl-3 mb-md-0 p-md-3 d-flex align-items-start publication-container">
+                                    <img src="assets/images/projects/r-shiny-ml-app.png" alt="R Shiny Machine Learning Visualization App" class="publication-cover rounded-sm">
+                                    <div class="pub-badge">2024</div>
+                                </div>
+                                <div class="col-md-8 col-xl-9 p-3 pl-md-0">
+                                    <h5 class="pub-item-title mt-0 mb-0 font-weight-normal">
+                                        R Shiny Machine Learning Visualization App
+                                    </h5>
+                                    <p class="mt-0 mb-0 small text-muted">R Shiny &middot; Interactive Visualization</p>
+                                    <p class="mt-0 mb-0 small text-muted">Interactive R Shiny app that visualizes how machine learning algorithms (Linear Regression, MLP, KNN, Logistic Regression) process data and generate predictions &mdash; letting users upload their own datasets, tune parameters, and compare model behavior in real time.</p>
+                                    <p class="small pb-0 mb-0 mt-1 lh-125 abstract-links">
+                                        <a target="_blank" href="https://github.com/thaohp113/data-visualization-project-2/blob/main/proposal.md" class="item_link">[Code]</a>
+                                        <a target="_blank" href="https://github.com/thaohp113/data-visualization-project-2/blob/main/Group%20G%20-%20Data%20Visualization%20Project%202%20(1).pdf" class="item_link">[Report]</a>
                                     </p>
                                 </div>
                             </div>
@@ -175,9 +270,6 @@
             <div class="row my-3">
                 <div class="col-12 col-lg-9 ml-auto">
                     <div class="row align-items-end flex-column flex-sm-row">
-                        <div class="col-12 col-sm">
-                            <div class="text-muted"><i>Layout draft v3</i></div>
-                        </div>
                         <div class="col-12 col-sm-auto ml-sm-auto mt-2 mt-sm-0">
                             <div class="footer-text text-muted">&copy; 2026 Ha Phuong Thao</div>
                         </div>
